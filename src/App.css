@@ -1,0 +1,13 @@
+/* Reset Vite defaults for full-width landing page */
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  max-width: none;
+}
+
+.app {
+  width: 100%;
+  min-height: 100vh;
+}

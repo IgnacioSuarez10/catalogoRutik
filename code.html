@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Rutik | The Modern Lookbook</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ffc2cc",
+                        "background-light": "#f8f5f6",
+                        "background-dark": "#230f12",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 transition-colors duration-300">
+<!-- Main Layout Container -->
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Navigation Bar -->
+<header class="sticky top-0 z-50 w-full border-b border-primary/20 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md px-6 md:px-20 py-4 flex items-center justify-between">
+<div class="flex items-center gap-12">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 flex items-center justify-center text-slate-900 dark:text-slate-100">
+<span class="material-symbols-outlined text-3xl">filter_vintage</span>
+</div>
+<h1 class="text-xl font-extrabold tracking-tighter uppercase">Rutik</h1>
+</div>
+<nav class="hidden md:flex items-center gap-8"><a class="text-sm font-semibold tracking-wide hover:text-primary transition-colors" href="#">Carteras</a>
+<a class="text-sm font-semibold tracking-wide hover:text-primary transition-colors" href="#">Minibags</a>
+<a class="text-sm font-semibold tracking-wide hover:text-primary transition-colors" href="#">Morrales</a>
+<a class="text-sm font-semibold tracking-wide hover:text-primary transition-colors" href="#">Infantil</a></nav>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden lg:flex items-center bg-primary/10 dark:bg-primary/5 rounded-full px-4 py-1.5 border border-primary/20">
+<span class="material-symbols-outlined text-sm text-primary">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-40 placeholder:text-slate-400 dark:placeholder:text-slate-500" placeholder="Find your style..." type="text"/>
+</div>
+<button class="flex items-center justify-center p-2 rounded-full hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+<button class="flex items-center justify-center p-2 rounded-full hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined">person</span>
+</button>
+</div>
+</header>
+<main class="flex-1">
+<!-- 1. Hero Lookbook Slider (Static representation) -->
+<section class="relative w-full aspect-[21/9] min-h-[600px] overflow-hidden flex items-center">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-r from-background-dark/60 via-transparent to-transparent z-10"></div>
+<img class="w-full h-full object-cover" data-alt="Editorial shot of a high-end leather handbag on minimalist pedestal" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_4DeEONlTsDUOXlv2sPcS2YfJRkY1_I_9aUPJP0-3DRvhHnZZ2taBboSCvbTWTy5QV2kMy6sf6yvmmsm5KmIdLKO-Lafzzw_9n_iUcWtAdYNKyzEvTJriS-tK0nSUa7J0urVAPlpYjS1lNWMmV_puxCLuWix19zDk3LV7xtA5LyFg7ZJ48lsw_Fab9hr6rEJFLjh5Zw61CEs7Weq7cuNg5_irKDQ1tYdz3-UeHt7yMVwv5Bw4fFzudHMmGYHygAPOX6WXsWWBpPw"/>
+</div>
+<div class="relative z-20 px-6 md:px-20 max-w-3xl flex flex-col gap-6">
+<span class="text-primary font-bold tracking-[0.3em] uppercase text-sm">Autumn / Winter '24</span>
+<h2 class="text-5xl md:text-7xl font-light text-white leading-none">The Art of <br/><span class="font-black italic">Modern Carry</span></h2>
+<p class="text-white/80 text-lg max-w-md font-light leading-relaxed">
+                        A curated collection of architectural forms and sustainable leathers designed for the global nomad.
+                    </p>
+<div class="flex gap-4">
+<button class="bg-primary hover:bg-primary/90 text-background-dark px-8 py-4 rounded-full font-bold transition-all transform hover:scale-105">
+                            Explore Collection
+                        </button>
+<button class="border border-white/30 hover:bg-white/10 text-white px-8 py-4 rounded-full font-bold backdrop-blur-sm transition-all">
+                            View Lookbook
+                        </button>
+</div>
+</div>
+<!-- Slider Nav -->
+<div class="absolute bottom-10 right-20 z-20 flex gap-4">
+<div class="w-12 h-1 bg-white/30 rounded-full overflow-hidden">
+<div class="w-1/3 h-full bg-primary"></div>
+</div>
+<div class="w-12 h-1 bg-white/10 rounded-full"></div>
+<div class="w-12 h-1 bg-white/10 rounded-full"></div>
+</div>
+</section>
+<!-- 2. The Collections -->
+<section class="py-24 px-6 md:px-20">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+<div>
+<h3 class="text-3xl font-bold tracking-tight mb-2">The Collections</h3>
+<p class="text-slate-500 dark:text-slate-400">Thoughtfully designed for every facet of life.</p>
+</div>
+<div class="flex gap-4 overflow-x-auto hide-scrollbar pb-2"><button class="px-6 py-2 rounded-full bg-primary text-background-dark font-bold whitespace-nowrap">Carteras</button>
+<button class="px-6 py-2 rounded-full bg-slate-200 dark:bg-slate-800 hover:bg-primary/20 transition-colors font-semibold whitespace-nowrap">Minibags</button>
+<button class="px-6 py-2 rounded-full bg-slate-200 dark:bg-slate-800 hover:bg-primary/20 transition-colors font-semibold whitespace-nowrap">Morrales / Neceser</button>
+<button class="px-6 py-2 rounded-full bg-slate-200 dark:bg-slate-800 hover:bg-primary/20 transition-colors font-semibold whitespace-nowrap">Sección Infantil</button></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Carteras -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden rounded-2xl mb-6 relative">
+<img alt="Hand-crafted luxury leather tote" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7K_vDNjLrIMmF4sR3qpUeYHhoDKY5DMiAVDG8WhiPVgLuMYu8cZc15thTe_I78oZRkEQfQbwMrLu4Bg_C8QGluEBEBvBfN0RZ-87_yR-oN0NcKQrDjps-Bq4xUrmN9q1a3SzxbwtyWLDvIgD3uKqdd7WIorjz6tFV_Xy4fQLc2P8jIiN_3sF_3SnxoMT-JpmeIE2I9vME2aJOf-DTkAH5sq4T6my_NXF_3-XL4t2pMrQ65FQ59XqV14cVcRwIavtT9QpWixc-5wA"/>
+<div class="absolute inset-0 bg-background-dark/0 group-hover:bg-background-dark/20 transition-colors"></div>
+</div>
+<h4 class="text-xl font-bold">Carteras</h4>
+<p class="text-slate-500 dark:text-slate-400 mb-4">Diseños exclusivos para el día a día.</p>
+<span class="text-primary font-bold flex items-center gap-2 group-hover:gap-4 transition-all">
+                            Ver Selección <span class="material-symbols-outlined">arrow_right_alt</span>
+</span>
+</div>
+<!-- Minibags -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden rounded-2xl mb-6 relative">
+<img alt="Elegant mini leather bag" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBS9ASnusggAr0vJX2KHr7BGGlx6pQVjwxV9FTEl5sM_2i3RClili_6ipoxIeTrp96lXQZur7SuSVFGktj2YtAd_LP3D5SrwDcNFh4d2h7e2cscrmNl-ydeh8g_etYyjrA66rvE4nb1gcEFr3d5JpGyPjiXcBdUX6Om-znlFRnsXdD7vgIHIiCY6v7_Mk_buEHqfxSFRM47n0hFXFvzbPBf82AsBwXxjbnqTHiJjaAaf1cq_KHwU7gpp7Tvr071EUZ9JX1kvhOQFqo"/>
+<div class="absolute inset-0 bg-background-dark/0 group-hover:bg-background-dark/20 transition-colors"></div>
+</div>
+<h4 class="text-xl font-bold">Minibags</h4>
+<p class="text-slate-500 dark:text-slate-400 mb-4">Lo esencial con estilo minimalista.</p>
+<span class="text-primary font-bold flex items-center gap-2 group-hover:gap-4 transition-all">
+                            Ver Selección <span class="material-symbols-outlined">arrow_right_alt</span>
+</span>
+</div>
+<!-- Morrales / Neceser -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden rounded-2xl mb-6 relative">
+<img alt="Leather messenger bag and pouch" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhQ9evNDJmavPHeZvc67gx-86uPSBP1iQ6Cnh0pegUmlZ-vRbL7yzhbv83NluB9Oc3uGXPf9nFt4x9tw4mTijmmVX33rX9-0GSFkToRwGLZQ7vNLpPAlgNxmyNzS2L8BgDIP8UrUr4771JWSBA7qWh2K03ao1TZHK0tD_MwuattqyGqgKdjjOMJFlsEdp3UbB2ZaCI8YylX8U1XCFFUHeiUcvWDVrOd7g8GJd9VMl5Px2nW4P_l9JRwn-NhlU83T8LCkqroqS-1hA"/>
+<div class="absolute inset-0 bg-background-dark/0 group-hover:bg-background-dark/20 transition-colors"></div>
+</div>
+<h4 class="text-xl font-bold">Morrales &amp; Neceser</h4>
+<p class="text-slate-500 dark:text-slate-400 mb-4">Funcionalidad para tus viajes y rutina.</p>
+<span class="text-primary font-bold flex items-center gap-2 group-hover:gap-4 transition-all">
+                            Ver Selección <span class="material-symbols-outlined">arrow_right_alt</span>
+</span>
+</div>
+<!-- Sección Infantil -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden rounded-2xl mb-6 relative">
+<img alt="Children's leather collection" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDG7Q7BbzlimS0JoTyUyWLHMuQMNNUe9aWXMXYayPTXx29fwsl5ZUMIOTbKb6f-V_UU8dYst9_C3GqFUQkgsJAd2h__w-zLFW55JXRg3bR2KZ-A7WsWh_5MGjNZYcyGe84XGP0IdldYa2cnR6qeGO5drI4cBTsWLAx80t7u-oTZLuH1ka-USEhb02GwXnSc00Mqlk5OE-agLDz4xCutFnSeqYbbjjaNSegUM2cvQCTg3OUGqUjF0aaSgFz0KBW3tvaHeqJ2Pue_oSc"/>
+<div class="absolute inset-0 bg-background-dark/0 group-hover:bg-background-dark/20 transition-colors"></div>
+</div>
+<h4 class="text-xl font-bold">Sección Infantil</h4>
+<p class="text-slate-500 dark:text-slate-400 mb-4">Calidad artesanal para los más pequeños.</p>
+<span class="text-primary font-bold flex items-center gap-2 group-hover:gap-4 transition-all">
+                            Ver Selección <span class="material-symbols-outlined">arrow_right_alt</span>
+</span>
+</div>
+</div>
+</section>
+<!-- 3. Featured Crafts -->
+<section class="bg-primary/5 dark:bg-primary/5 py-24 px-6 md:px-20 border-y border-primary/10">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div class="space-y-8">
+<span class="text-primary font-bold tracking-widest uppercase">The Process</span>
+<h3 class="text-4xl md:text-5xl font-light leading-tight">Meticulously Crafted <br/><span class="font-bold">Sustainable Luxury</span></h3>
+<p class="text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
+                            Our artisans spend over 40 hours on every single piece, ensuring that every stitch and seam meets the highest standard of durability and aesthetics. We source only Gold-rated LWG leather.
+                        </p>
+<div class="grid grid-cols-2 gap-8 py-4">
+<div class="flex flex-col gap-2">
+<span class="material-symbols-outlined text-primary text-4xl">eco</span>
+<h5 class="font-bold">Eco-Tanned Leather</h5>
+<p class="text-sm text-slate-500">Vegetable tanned processes reduce chemical waste by 90%.</p>
+</div>
+<div class="flex flex-col gap-2">
+<span class="material-symbols-outlined text-primary text-4xl">precision_manufacturing</span>
+<h5 class="font-bold">Artisanal Stitching</h5>
+<p class="text-sm text-slate-500">Hand-finished details that define our signature aesthetic.</p>
+</div>
+</div>
+<button class="bg-background-dark dark:bg-primary text-white dark:text-background-dark px-10 py-4 rounded-full font-bold">
+                            Our Craftsmanship Story
+                        </button>
+</div>
+<div class="relative">
+<div class="aspect-square bg-primary/20 absolute -top-10 -right-10 w-full h-full rounded-2xl -z-10"></div>
+<img class="w-full aspect-square object-cover rounded-2xl shadow-2xl" data-alt="Hands of a craftsman working with leather tools and dark leather hide" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQnaf4nnosKROR5yHbx9AY4TY0mqUR07Cb_CfCItjpMAHZ7S1IHZblM3_BvB5R1umBOkOwA2unhjhUmkR9jatx_FDMiOcRs9-BNWsNCTkrr34dmrCs88qfLjAW4TwCpOT3OJksliLg4lVj9ICn4D1vrrIwdgRM-e8DtSIsy6iKIeK0ppP-xN0oEleWT0QXj2Cq--Zsd3jqVMVGBYPcIBkW2Tt92fhZPJDK4RHmOypijhskxOY0STUnESCjCOSOzQfeX_uB-_BbuMk"/>
+</div>
+</div>
+</section>
+<!-- 4. Dynamic Gallery -->
+<section class="py-24 px-6 md:px-20">
+<div class="text-center max-w-2xl mx-auto mb-16">
+<h3 class="text-4xl font-bold mb-4">The Gallery</h3>
+<p class="text-slate-500">A visual journey through our latest silhouettes and street-style inspirations.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 auto-rows-[250px] md:auto-rows-[300px]">
+<div class="col-span-2 row-span-2 relative group overflow-hidden rounded-2xl">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Atmospheric shot of a person carrying a tote bag in a modern city" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzvMEIoxGGsQTFqL5GvK9SyP8EEiNdtd_A3F1MX9qZ8faCxr0Ai4BJc3AWGXTl7pi1RzOa4psJUAYOR5RMJ7zQ493hBCEJl8pjAbYLlpiRKOO94HVbd_XOF_0ZsparODkQdoZAtUWPB4yKFhd_-1u0p5BNi17ePB2EHiYM1sv-_A_SvHgA5U3kBz66AegM5iCLkX5fIo-PCgjuHK3GXO9D4kuxq7bl-MGsyqOczCcKC347NU9KRePXY26NGNgsKdjKvQCflPsqvxY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity p-8 flex flex-col justify-end">
+<p class="text-white font-bold text-xl">The Horizon Tote</p>
+<p class="text-primary text-sm uppercase font-bold tracking-widest">Street Series</p>
+</div>
+</div>
+<div class="col-span-1 row-span-1 relative group overflow-hidden rounded-2xl">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Close up of high quality leather textures" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLSI1R-mhgqQ7io0yFE9a9916zTYZWFcEmSOfAWAsXXbECTzhgEqJDO-VrVHt2HL1sDvmVoa35oqGjti6yyUF9Y-5uvtmUO-zQmuOPQ_vvvcVHJBEfYvGlq2amj7QJ9dFS0jIBow-LNwV6GNj56_cgqlvcHC89tjMrCFqUHIhIFDwKnS8HeQ0EimfQVTVxdYs4g4LJw91xMhJ8yvE7jD0e4AJ61oC451Fo52kYwzmZQukOK7YfpOiZh5YqSn_J_YDTIIhpZWZX1wE"/>
+</div>
+<div class="col-span-1 row-span-2 relative group overflow-hidden rounded-2xl">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Small elegant evening bag on a glass table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDG7Q7BbzlimS0JoTyUyWLHMuQMNNUe9aWXMXYayPTXx29fwsl5ZUMIOTbKb6f-V_UU8dYst9_C3GqFUQkgsJAd2h__w-zLFW55JXRg3bR2KZ-A7WsWh_5MGjNZYcyGe84XGP0IdldYa2cnR6qeGO5drI4cBTsWLAx80t7u-oTZLuH1ka-USEhb02GwXnSc00Mqlk5OE-agLDz4xCutFnSeqYbbjjaNSegUM2cvQCTg3OUGqUjF0aaSgFz0KBW3tvaHeqJ2Pue_oSc"/>
+</div>
+<div class="col-span-1 row-span-1 relative group overflow-hidden rounded-2xl">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A man with a leather briefcase in a business district" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyl5fgqcQBAjRC5Y4PSd_sz5CCEa2T61noWwncfViokLMz24DvvaQo4tOUb3lrEjN5noSuglv4QQ0PH_sz8pVwBffiUcSf8EXPEx_H5taU-R9EMS4899XbwiFU459ghkUFT0oBd24PvUOGLowwtTvm6A561yKcPsx-49QLjGR3lvbaZfjiUepGFiQxvqq5lzrIOYhoetf5LaQVHQzhb4rgUKqKaLpkGQXoUXhoNTKk0Ql1q1HYPV9v-rqovCf01JDieeqsQ1gJ5ZY"/>
+</div>
+</div>
+</section>
+<!-- 5. Our Story -->
+<section class="py-24 px-6 md:px-20 bg-background-dark text-white text-center flex flex-col items-center">
+<span class="text-primary font-bold tracking-[0.5em] uppercase mb-8">Heritage</span>
+<h3 class="text-5xl md:text-7xl font-light mb-12 max-w-4xl leading-tight">Born in Antwerp, <br/><span class="italic font-normal">Worn Everywhere.</span></h3>
+<div class="w-24 h-px bg-primary mb-12"></div>
+<p class="max-w-2xl text-lg text-white/70 leading-relaxed mb-12">
+                    Founded in 2012 by artisans Rutik and Marie, we set out to create more than just bags. We wanted to create companions for the modern life. Functional art that ages as gracefully as you do.
+                </p>
+<div class="flex gap-12 text-primary">
+<div class="flex flex-col items-center">
+<span class="text-3xl font-bold">12</span>
+<span class="text-xs uppercase tracking-widest text-white/50">Years</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="text-3xl font-bold">45</span>
+<span class="text-xs uppercase tracking-widest text-white/50">Ateliers</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="text-3xl font-bold">100%</span>
+<span class="text-xs uppercase tracking-widest text-white/50">Conscious</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<section class="py-24 px-6 md:px-20 bg-white dark:bg-slate-900 border-t border-primary/10">
+<div class="max-w-4xl mx-auto text-center mb-16">
+<h3 class="text-4xl md:text-5xl font-light mb-6 text-slate-900 dark:text-white">Productos <span class="font-bold">a Pedido</span></h3>
+<p class="text-lg text-slate-500 dark:text-slate-400 leading-relaxed">
+            Personaliza tu accesorio ideal. Creamos piezas únicas bajo pedido para adaptarnos a tus necesidades.
+        </p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-5 gap-8 max-w-6xl mx-auto">
+<div class="flex flex-col items-center group cursor-default">
+<div class="w-16 h-16 rounded-full bg-[#FFC0CB]/10 flex items-center justify-center mb-4 group-hover:bg-[#FFC0CB]/20 transition-colors">
+<span class="material-symbols-outlined text-[#FFC0CB] text-3xl">handbag</span>
+</div>
+<span class="font-semibold text-slate-800 dark:text-slate-200">Carteras</span>
+</div>
+<div class="flex flex-col items-center group cursor-default">
+<div class="w-16 h-16 rounded-full bg-[#FFC0CB]/10 flex items-center justify-center mb-4 group-hover:bg-[#FFC0CB]/20 transition-colors">
+<span class="material-symbols-outlined text-[#FFC0CB] text-3xl">backpack</span>
+</div>
+<span class="font-semibold text-slate-800 dark:text-slate-200">Mochilas</span>
+</div>
+<div class="flex flex-col items-center group cursor-default">
+<div class="w-16 h-16 rounded-full bg-[#FFC0CB]/10 flex items-center justify-center mb-4 group-hover:bg-[#FFC0CB]/20 transition-colors">
+<span class="material-symbols-outlined text-[#FFC0CB] text-3xl">shopping_bag</span>
+</div>
+<span class="font-semibold text-slate-800 dark:text-slate-200">Bolsos</span>
+</div>
+<div class="flex flex-col items-center group cursor-default">
+<div class="w-16 h-16 rounded-full bg-[#FFC0CB]/10 flex items-center justify-center mb-4 group-hover:bg-[#FFC0CB]/20 transition-colors">
+<span class="material-symbols-outlined text-[#FFC0CB] text-3xl">edit_square</span>
+</div>
+<span class="font-semibold text-slate-800 dark:text-slate-200">Cartucheras</span>
+</div>
+<div class="flex flex-col items-center group cursor-default">
+<div class="w-16 h-16 rounded-full bg-[#FFC0CB]/10 flex items-center justify-center mb-4 group-hover:bg-[#FFC0CB]/20 transition-colors">
+<span class="material-symbols-outlined text-[#FFC0CB] text-3xl">more_horiz</span>
+</div>
+<span class="font-semibold text-slate-800 dark:text-slate-200">Otros</span>
+</div>
+</div>
+<div class="mt-16 text-center">
+<button class="border-2 border-[#FFC0CB] text-slate-900 dark:text-white px-10 py-3 rounded-full font-bold hover:bg-[#FFC0CB] hover:text-white transition-all">
+            Consultar Presupuesto
+        </button>
+</div>
+</section><footer class="bg-background-light dark:bg-background-dark border-t border-primary/10 pt-20 pb-10 px-6 md:px-20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-20">
+<div class="col-span-1 md:col-span-2">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-3xl text-primary">filter_vintage</span>
+<h1 class="text-2xl font-extrabold tracking-tighter uppercase">Rutik</h1>
+</div>
+<p class="text-slate-500 max-w-sm mb-8">
+                        The ultimate destination for modern, high-end accessories. Discover the art of carry.
+                    </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full border border-primary/20 flex items-center justify-center hover:bg-primary transition-colors hover:text-background-dark" href="#">
+<span class="material-symbols-outlined text-xl">share</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-primary/20 flex items-center justify-center hover:bg-primary transition-colors hover:text-background-dark" href="#">
+<span class="material-symbols-outlined text-xl">camera_outdoor</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-primary/20 flex items-center justify-center hover:bg-primary transition-colors hover:text-background-dark" href="#">
+<span class="material-symbols-outlined text-xl">public</span>
+</a>
+</div>
+</div>
+<div>
+<h5 class="font-bold mb-6">Discovery</h5>
+<ul class="space-y-4 text-slate-500 text-sm">
+<li><a class="hover:text-primary transition-colors" href="#">Our Journal</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Store Locator</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Care Guide</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Bespoke Services</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold mb-6">Newsletter</h5>
+<p class="text-sm text-slate-500 mb-4">Join our inner circle for early access to lookbooks.</p>
+<div class="flex flex-col gap-2">
+<input class="bg-primary/5 border border-primary/20 rounded-lg px-4 py-2 focus:ring-primary focus:border-primary" placeholder="Email Address" type="email"/>
+<button class="bg-primary text-background-dark py-2 rounded-lg font-bold">Subscribe</button>
+</div>
+</div>
+</div>
+<div class="pt-10 border-t border-primary/10 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-400">
+<p>© 2024 Rutik Accessories. All Rights Reserved.</p>
+<div class="flex gap-8">
+<a class="hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-primary transition-colors" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+</div>
+</body></html>
